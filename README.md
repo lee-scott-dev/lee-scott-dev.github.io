@@ -1,14 +1,12 @@
 # lee-scott.com
 
-Personal portfolio website built with HTML and CSS, hosted on GitHub Pages.
+Personal website, hosted on GitHub Pages.
 
 ## Overview
 
-Single-page landing site with a summary of skills and tools, links to GitHub, LinkedIn, and a design portfolio. Built to be clean, fast, and minimal.
+A single page with a short introduction, selected projects, links to GitHub, LinkedIn and a design portfolio, and a way to get in touch. Built to be fast and minimal.
 
-## Tech Stack
-- HTML
-- CSS
-- Font Awesome
-- Google Fonts
+## Tech stack
+- HTML, CSS and a little vanilla JavaScript
+- No frameworks, build step, external fonts or trackers
 - GitHub Pages
